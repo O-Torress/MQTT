@@ -1,0 +1,17 @@
+{
+  "name": "mqtt",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Oscar Torres",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@colors/colors": "^1.6.0",
+    "aedes": "^1.0.1",
+    "mqtt": "^5.15.0"
+  }
+}
